@@ -1,0 +1,19 @@
+{
+  "name": "examzone-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "ExamZone Backend API",
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "@aws-sdk/client-dynamodb": "^3.958.0",
+    "@aws-sdk/lib-dynamodb": "^3.958.0"
+  }
+}

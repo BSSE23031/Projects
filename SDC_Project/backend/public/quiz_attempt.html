@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Attempt Quiz</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <h1 id="quizTitle">Attempt Quiz</h1>
+      <p id="timer" style="font-weight: bold; color: #fff"></p>
+    </header>
+
+    <section class="main">
+      <!-- ❌ form submit disable -->
+      <form id="quizForm" onsubmit="return false;"></form>
+
+      <!-- ✅ IMPORTANT -->
+      <button class="btn" id="submitBtn" type="button">Submit Quiz</button>
+
+      <p id="msg" style="margin-top: 15px; font-weight: bold"></p>
+    </section>
+
+    <script src="js/quiz-attempt.js"></script>
+  </body>
+</html>

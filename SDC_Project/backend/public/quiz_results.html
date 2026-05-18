@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Quiz Results | ExamZone</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <h1>Quiz Results</h1>
+    </header>
+
+    <!-- Main Content -->
+    <section class="main dashboard-container">
+      <table class="quiz-table">
+        <thead>
+          <tr>
+            <th>Course ID</th>
+            <th>Course Name</th>
+            <th>Quiz</th>
+            <th>Obtained Marks</th>
+            <th>Total Marks</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+
+        <tbody id="resultBody"></tbody>
+      </table>
+
+      <!-- ✅ Back Button (same as Exam Results) -->
+      <a href="student-dashboard.html" class="btn" style="margin-top: 20px">
+        Back to Dashboard
+      </a>
+    </section>
+
+    <!-- JS -->
+    <script src="js/quiz-results.js"></script>
+  </body>
+</html>

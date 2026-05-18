@@ -1,0 +1,265 @@
+/* Global */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f2f4f8;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background: linear-gradient(135deg, #1f3c58, #2c5876);
+  color: white;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.header h1 {
+  margin: 10px 0 5px;
+  font-size: 42px;
+  letter-spacing: 1px;
+}
+
+.header p {
+  margin: 0;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Logo */
+.logo {
+  width: 300px;
+  margin-bottom: 15px;
+}
+
+/* Main Section */
+.main {
+  background-color: white;
+  width: 80%;
+  max-width: 900px;
+  margin: -40px auto 40px;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.main h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+  color: #1f3c58;
+}
+
+.main p {
+  font-size: 15px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  text-decoration: none;
+  background-color: #2c82c9;
+  color: white;
+  padding: 14px 30px;
+  margin: 10px;
+  display: inline-block;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #1f5f96;
+  transform: translateY(-2px);
+}
+
+/* Footer */
+.footer {
+  background-color: #1f3c58;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}
+
+/* Login Form */
+.login-form {
+  background-color: white;
+  width: 300px;
+  margin: auto;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: left;
+}
+
+.login-form input,
+.login-form select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+}
+
+.login-form label {
+  font-weight: bold;
+}
+
+.note {
+  margin-top: 15px;
+  font-size: 13px;
+  color: gray;
+}
+
+.exam-card {
+  background-color: #f9fbfd;
+  border: 1px solid #e0e6ed;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px auto;
+  width: 70%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.exam-card h3 {
+  color: #1f3c58;
+  margin-bottom: 10px;
+}
+
+.exam-card p {
+  margin: 5px 0;
+  color: #555;
+}
+.dashboard-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto;
+}
+
+/* Section Title */
+.section-title {
+  font-size: 26px;
+  color: #1f3c58;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* No Quiz Available Box */
+.no-quiz {
+  background-color: #fff3cd;
+  color: #856404;
+  padding: 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Quiz Table */
+.quiz-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.quiz-table th {
+  background-color: #1f3c58;
+  color: white;
+  padding: 14px;
+  font-size: 14px;
+}
+
+.quiz-table td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #e6eaf0;
+  font-size: 14px;
+}
+
+/* Status Badges */
+.status-attempted {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.status-not-attempted {
+  background-color: #f8d7da;
+  color: #721c24;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+/* Start Exam Button */
+.start-btn {
+  background-color: #2c82c9;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.start-btn:hover {
+  background-color: #1f5f96;
+}
+
+/* =========================
+   TEACHER DASHBOARD ADDONS
+========================= */
+
+.teacher-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  text-align: left;
+}
+
+.teacher-card h3 {
+  margin-bottom: 15px;
+  color: #1f3c58;
+}
+
+/* Create Quiz Button */
+.create-btn {
+  background-color: #28a745;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.create-btn:hover {
+  background-color: #1e7e34;
+}
+
+.status-pass {
+  color: green;
+  font-weight: bold;
+}
+
+.status-fail {
+  color: red;
+  font-weight: bold;
+}

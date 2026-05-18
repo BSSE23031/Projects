@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Create Subjective Exam | ExamZone</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header"><h1>Create Subjective Exam</h1></header>
+
+    <section class="main">
+      <form id="examForm">
+        <input id="title" placeholder="Exam Title" required /><br /><br />
+        <input id="courseId" placeholder="Course ID" required /><br /><br />
+        <input id="batch" placeholder="Batch" required /><br /><br />
+        <select id="section" required>
+          <option value="">Select Section</option>
+          <option>A</option>
+          <option>B</option>
+          <option>C</option></select
+        ><br /><br />
+        <input
+          id="duration"
+          type="number"
+          placeholder="Time (minutes)"
+          required
+        /><br /><br />
+
+        <h3>Questions</h3>
+        <div id="questions"></div>
+        <button type="button" class="btn" onclick="addQ()">Add Question</button
+        ><br /><br />
+        <button class="btn">Save Exam</button>
+      </form>
+      <p id="msg"></p>
+    </section>
+
+    <script src="js/create-subjective-exam.js"></script>
+  </body>
+</html>

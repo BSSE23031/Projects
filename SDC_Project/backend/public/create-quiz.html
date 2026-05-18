@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Create Quiz | ExamZone</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="header"><h1>Create Objective Quiz</h1></header>
+
+    <section class="main">
+      <form id="quizForm">
+        <input id="title" placeholder="Quiz Title" required /><br /><br />
+        <input
+          id="batch"
+          placeholder="Batch (e.g BSCS-2022)"
+          required
+        /><br /><br />
+        <select id="section" required>
+          <option value="">Select Section</option>
+          <option>A</option>
+          <option>B</option>
+          <option>C</option></select
+        ><br /><br />
+        <input
+          id="time"
+          type="number"
+          placeholder="Time (minutes)"
+          required
+        /><br /><br />
+
+        <h3>Questions</h3>
+        <div id="questions"></div>
+
+        <button type="button" class="btn" onclick="addQuestion()">
+          Add Question</button
+        ><br /><br />
+        <button class="btn">Save Quiz</button>
+      </form>
+      <p id="msg"></p>
+    </section>
+
+    <script src="js/create-quiz.js"></script>
+  </body>
+</html>

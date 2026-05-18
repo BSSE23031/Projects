@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sign Up | ExamZone</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <img src="images/logo.png" alt="ExamZone Logo" class="logo" />
+      <h1>ExamZone</h1>
+      <p>User Registration</p>
+    </header>
+
+    <!-- Signup Section -->
+    <section class="main">
+      <h2>Create Account</h2>
+
+      <form class="login-form" id="signupForm">
+        <label>Full Name</label><br />
+        <input type="text" id="name" required /><br /><br />
+
+        <label>Email Address</label><br />
+        <input type="email" id="email" required /><br /><br />
+
+        <label>Password</label><br />
+        <input type="password" id="password" required /><br /><br />
+
+        <!-- ✅ ROLE SELECT -->
+        <label>Role</label><br />
+        <select id="role" required>
+          <option value="">Select Role</option>
+          <option value="student">Student</option>
+          <option value="teacher">Teacher</option>
+        </select>
+        <br /><br />
+
+        <!-- 👨‍🎓 STUDENT FIELDS -->
+        <div id="studentFields">
+          <label>Roll Number</label><br />
+          <input
+            type="text"
+            id="rollNo"
+            placeholder="e.g. BSCS-22-101"
+          /><br /><br />
+
+          <label>Batch</label><br />
+          <input type="text" id="batch" /><br /><br />
+
+          <label>Section</label><br />
+          <select id="section">
+            <option value="">Select Section</option>
+            <option value="A">Section A</option>
+            <option value="B">Section B</option>
+            <option value="C">Section C</option>
+          </select>
+          <br /><br />
+        </div>
+
+        <button type="submit" class="btn">Sign Up</button>
+      </form>
+
+      <p class="note">
+        Already registered? <a href="login.html">Login here</a>
+      </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2026 ExamZone | AWS-Based Online Examination System</p>
+    </footer>
+
+    <!-- JS -->
+    <script src="js/signup.js"></script>
+
+    <!-- ✅ ROLE-BASED UI SCRIPT -->
+    <script>
+      const roleSelect = document.getElementById("role");
+      const studentFields = document.getElementById("studentFields");
+
+      studentFields.style.display = "none";
+
+      roleSelect.addEventListener("change", function () {
+        if (this.value === "student") {
+          studentFields.style.display = "block";
+        } else {
+          studentFields.style.display = "none";
+        }
+      });
+    </script>
+  </body>
+</html>
